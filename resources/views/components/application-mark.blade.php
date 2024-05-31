@@ -1,1 +1,1 @@
-<img src="{{ asset('logo.png') }}" alt="AT Ease Insurance Logo" class="h-32 w-auto">
+<img src="{{ asset('logo.png') }}" alt="AT Ease Insurance Logo" class="h-10 w-auto">
