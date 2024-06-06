@@ -1,18 +1,18 @@
-<nav x-data="{ open: false }" class="bg-white text-black border-b border-gray-100">
+<nav x-data="{ open: false }" class="bg-white text-black">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16 md:h-24">
             <a wire:navigate href="{{ route('web.home') }}">
                 <x-application-logo/>
             </a>
 
-            <div class="hidden md:flex items-center space-x-6">
-                <a wire:navigate href="{{ route('web.products') }}" class="font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+            <div class="hidden md:flex items-center space-x-6 text-slate-700">
+                <a wire:navigate href="{{ route('web.products') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.products')])>
                     {{ __("Our Products") }}
                 </a>
-                <a wire:navigate href="{{ route('web.about') }}" class="font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                <a wire:navigate href="{{ route('web.about') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
                     {{ __("About Us") }}
                 </a>
-                <a wire:navigate href="{{ route('web.quote') }}" class="font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                <a wire:navigate href="{{ route('web.quote') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.quote')])>
                     {{ __("Get a Quote") }}
                 </a>
             </div>

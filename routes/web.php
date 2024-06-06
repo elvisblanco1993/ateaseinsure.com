@@ -20,4 +20,6 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+
+    Route::get('/slides', \App\Livewire\Slider\Index::class)->name('slides.index');
 });
