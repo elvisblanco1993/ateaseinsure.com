@@ -1,4 +1,4 @@
-<nav x-data="{ open: false }" class="bg-white text-black">
+<nav x-data="{ open: false }" class="bg-white text-slate-700 text-base uppercase">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16 md:h-24">
             <a wire:navigate href="{{ route('web.home') }}">
@@ -6,26 +6,26 @@
             </a>
 
             <div class="hidden md:flex items-center space-x-6 text-slate-700">
-                <a wire:navigate href="{{ route('web.products') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.products')])>
+                <a wire:navigate href="{{ route('web.products') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.products')])>
                     {{ __("Our Products") }}
                 </a>
-                <a wire:navigate href="{{ route('web.about') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
+                <a wire:navigate href="{{ route('web.about') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
                     {{ __("About Us") }}
                 </a>
-                <a wire:navigate href="{{ route('web.quote') }}" @class(['font-medium hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.quote')])>
+                <a wire:navigate href="{{ route('web.quote') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.quote')])>
                     {{ __("Get a Quote") }}
                 </a>
             </div>
 
             <div class="hidden md:block font-medium">
                 <small class="text-slate-600">{{ __("Speak with an agent") }}</small>
-                <a wire:navigate href="tel:+19999999999" class="block font-medium text-[#5c9c0d]">(999) 999-9999</a>
+                <a wire:navigate href="tel:+19999999999" class="block font-semibold text-[#5c9c0d]">(999) 999-9999</a>
             </div>
 
             {{-- Mobile menu --}}
             <div class="md:hidden">
                 <div class="flex items-center space-x-4">
-                    <a wire:navigate href="" class="text-sm font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                    <a wire:navigate href="" class="text-sm font-semibold text-slate-700 hover:text-[#5c9c0d] transition-all">
                         {{ __("Get a Quote") }}
                     </a>
                     <button x-on:click="open = ! open">
@@ -48,13 +48,13 @@
 
                     <div class="mt-6 px-4 sm:px-6 space-y-3">
                         {{-- Menu Links --}}
-                        <a wire:navigate href="{{ route('web.products') }}" class="block w-full text-base font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                        <a wire:navigate href="{{ route('web.products') }}" class="block w-full text-base font-semibold text-slate-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Our Products") }}
                         </a>
-                        <a wire:navigate href="{{ route('web.about') }}" class="block w-full text-base font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                        <a wire:navigate href="{{ route('web.about') }}" class="block w-full text-base font-semibold text-slate-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("About Us") }}
                         </a>
-                        <a wire:navigate href="{{ route('web.quote') }}" class="block w-full text-base font-medium text-slate-700 hover:text-[#5c9c0d] transition-all">
+                        <a wire:navigate href="{{ route('web.quote') }}" class="block w-full text-base font-semibold text-slate-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Get a Quote") }}
                         </a>
                     </div>

@@ -17,7 +17,7 @@
         <!-- Styles -->
         @livewireStyles
     </head>
-    <body class="font-sans text-gray-900 text-lg antialiased">
+    <body class="font-sans text-gray-900 text-xl antialiased">
         @include('web.partials.navigation')
 
         @yield('content')
