@@ -6,7 +6,7 @@
             </a>
 
             <div class="hidden md:flex items-center space-x-6 text-stone-600">
-                <a wire:navigate href="{{ route('web.products') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.products')])>
+                <a wire:navigate href="{{ route('web.personal-insurance') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.personal-insurance')])>
                     {{ __("Our Products") }}
                 </a>
                 <a wire:navigate href="{{ route('web.about') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
@@ -48,7 +48,7 @@
 
                     <div class="mt-6 px-4 sm:px-6 space-y-3">
                         {{-- Menu Links --}}
-                        <a wire:navigate href="{{ route('web.products') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
+                        <a wire:navigate href="{{ route('web.personal-insurance') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Our Products") }}
                         </a>
                         <a wire:navigate href="{{ route('web.about') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">

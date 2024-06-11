@@ -5,7 +5,8 @@ use App\Http\Controllers\WebController;
 
 Route::get('/', [WebController::class, 'home'])->name('web.home');
 Route::get('/about', [WebController::class, 'about'])->name('web.about');
-Route::get('/products', [WebController::class, 'products'])->name('web.products');
+Route::get('/personal-insurance', [WebController::class, 'personalInsurance'])->name('web.personal-insurance');
+Route::get('/commercial-insurance', [WebController::class, 'commercialInsurance'])->name('web.commercial-insurance');
 Route::get('/quote', [WebController::class, 'quote'])->name('web.quote');
 
 /**

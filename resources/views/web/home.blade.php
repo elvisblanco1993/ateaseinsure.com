@@ -22,7 +22,7 @@
                 <p>{{ __('Welcome to AT EASE, your trusted partner in home and business insurance in Pembroke Pines, Florida since 2021. Our mission is to provide our clients with the protection and security they deserve. We have a team of insurance experts committed to providing you with exceptional and personalized service, advising you every step of the way to ensure you get the best coverage possible.') }}
                 </p>
                 <div class="mt-6 flex items-center space-x-4">
-                    <a href="{{ route('web.products') }}" class="cta-secondary-link">{{ __('Learn more') }}</a>
+                    <a href="{{ route('web.personal-insurance') }}" class="cta-secondary-link">{{ __('Learn more') }}</a>
                     <a href="{{ route('web.quote') }}" class="cta-link">{{ __('Get a quote') }}</a>
                 </div>
             </div>

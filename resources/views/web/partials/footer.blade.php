@@ -29,21 +29,21 @@
             <div class="col-span-1">
                 <div class="text-white font-bold">{{__("Personal Insurance")}}</div>
                 <ul class="mt-3 space-y-2">
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Home") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Auto") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Motorcycle") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Renters") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Condo") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Home") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Auto") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Motorcycle") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Renters") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Condo") }}</a></li>
                 </ul>
             </div>
 
             <div class="col-span-1">
                 <div class="text-white font-bold">{{ __("Commercial Insurance") }}</div>
                 <ul class="mt-3 space-y-2">
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Small General Liability") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Commercial Auto/Trucking") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Commercial Property") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.products') }}">{{ __("Professional Liability") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Small General Liability") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Commercial Auto/Trucking") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Commercial Property") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-white" href="{{ route('web.personal-insurance') }}">{{ __("Professional Liability") }}</a></li>
                 </ul>
             </div>
 

@@ -16,9 +16,14 @@ class WebController extends Controller
         return view('web.about');
     }
 
-    public function products()
+    public function personalInsurance()
     {
-        return view('web.products');
+        return view('web.personal-insurance');
+    }
+
+    public function commercialInsurance()
+    {
+        return view('web.commercial-insurance');
     }
 
     public function quote()
