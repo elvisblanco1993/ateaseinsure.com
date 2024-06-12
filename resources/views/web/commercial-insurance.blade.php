@@ -13,30 +13,39 @@
                 <div class="mt-3 flex items-center space-x-2 text-xs font-medium text-stone-300">
                     <a wire:navigate href="{{ route('web.home') }}">{{__("HOME")}}</a>
                     <span>&middot;</span>
-                    <a wire:navigate href="{{ route('web.personal-insurance') }}" class="text-[#91d043]">{{ __("COMMERCIAL INSURANCE") }}</a>
+                    <a wire:navigate href="{{ route('web.commercial-insurance') }}" class="text-[#91d043]">{{ __("COMMERCIAL INSURANCE") }}</a>
                 </div>
             </div>
         </div>
     </header>
 
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <section id="personal-insurance" class="py-12">
-            <h2 class="text-3xl font-bold">{{ __("Personal Insurance") }}</h2>
-
-            <div class="divide-y">
-                <div id="auto" class="py-6 prose max-w-full text-justify">
-                    {!! str(File::get(resource_path('markdown/web/products/auto-insurance.md')))->markdown() !!}
+        <section class="py-12">
+            <div class="grid md:grid-cols-2 items-center gap-8">
+                {{-- Small General Liability --}}
+                <div id="auto" class="py-6 text-justify">
+                    <h2 class="text-2xl font-bold">{{ __("Small General Liability Insurance") }}</h2>
+                    <p class="mt-3">{{ __("") }}</p>
+                    <div x-data="{ open: false }" class="mt-6" x-transition>
+                        <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
+                        <ul x-show="open" x-transition x-cloak class="mt-3 space-y-2">
+                            <li><span class="font-semibold"></span>: </li>
+                            <li><span class="font-semibold"></span>: </li>
+                            <li><span class="font-semibold"></span>: </li>
+                            <li><span class="font-semibold"></span>: </li>
+                            <li><span class="font-semibold"></span>: </li>
+                            <li><span class="font-semibold"></span>: </li>
+                        </ul>
+                    </div>
                 </div>
-                <div id="motorcycle" class="py-6 prose max-w-full text-justify">
-                    {!! str(File::get(resource_path('markdown/web/products/motorcycle-insurance.md')))->markdown() !!}
-                </div>
-                <div id="condo" class="py-6 prose max-w-full text-justify">
-                    {!! str(File::get(resource_path('markdown/web/products/condo-insurance.md')))->markdown() !!}
-                </div>
-                <div id="renters" class="py-6 prose max-w-full text-justify">
-                    {!! str(File::get(resource_path('markdown/web/products/renters-insurance.md')))->markdown() !!}
+                <div class="">
+                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                        alt=""
+                        class="h-full w-full object-cover aspect-[9/10]">
                 </div>
             </div>
         </section>
     </main>
+
+    @include('web.partials.cta')
 @endsection
