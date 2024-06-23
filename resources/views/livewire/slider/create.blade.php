@@ -1,7 +1,7 @@
 <div>
-    <x-button>{{ __("Create") }}</x-button>
+    <x-button wire:click="$toggle('modal')">{{ __("Create") }}</x-button>
 
-    <x-dialog-modal>
+    <x-dialog-modal wire:model="modal">
         <x-slot name="title">{{ __("Add slide") }}</x-slot>
         <x-slot name="content">
             <div>
@@ -29,11 +29,28 @@
             </div>
 
             <div class="mt-4">
-                <x-label for="subtitle">{{ __("Subtitle") }}</x-label>
-                <x-input id="subtitle" type="text" wire:model="subtitle" class="mt-1 w-full" />
+                <x-label for="primary_btn_label">{{ __("Primary button label") }}</x-label>
+                <x-input id="primary_btn_label" type="text" wire:model="primary_btn_label" class="mt-1 w-full" />
             </div>
 
+            <div class="mt-4">
+                <x-label for="primary_btn_link">{{ __("Primary button link") }}</x-label>
+                <x-input id="primary_btn_link" type="text" wire:model="primary_btn_link" class="mt-1 w-full" />
+            </div>
+
+            <div class="mt-4">
+                <x-label for="secondary_btn_label">{{ __("Secondary button label") }}</x-label>
+                <x-input id="secondary_btn_label" type="text" wire:model="secondary_btn_label" class="mt-1 w-full" />
+            </div>
+
+            <div class="mt-4">
+                <x-label for="secondary_btn_link">{{ __("Secondary button link") }}</x-label>
+                <x-input id="secondary_btn_link" type="text" wire:model="secondary_btn_link" class="mt-1 w-full" />
+            </div>
         </x-slot>
-        <x-slot name="footer"></x-slot>
+        <x-slot name="footer">
+            <x-secondary-button wire:click="$toggle('modal')">{{ __("Cancel") }}</x-secondary-button>
+            <x-button wire:click="save">{{ __("Save slide") }}</x-button>
+        </x-slot>
     </x-dialog-modal>
 </div>

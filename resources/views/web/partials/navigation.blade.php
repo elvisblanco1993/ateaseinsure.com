@@ -1,6 +1,6 @@
 <nav x-data="{ open: false }" class="bg-white text-stone-700 text-sm uppercase">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-16 md:h-24">
+        <div class="flex items-center justify-between h-[10vh] md:h-24">
             <a wire:navigate href="{{ route('web.home') }}">
                 <x-application-logo/>
             </a>

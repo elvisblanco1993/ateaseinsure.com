@@ -6,7 +6,8 @@
 {{-- Page Content --}}
 @section('content')
     {{-- Hero Section --}}
-    <header class="bg-green-400 md:h-[calc(100vh-7rem)] mx-4 rounded-xl">
+    <header class="h-[90vh]">
+        @livewire('slider.showcase')
     </header>
     {{-- End | Hero Section --}}
 

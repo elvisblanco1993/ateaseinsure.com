@@ -7,9 +7,9 @@
 }
 
 .cta-link {
-    @apply px-5 py-3 rounded-md bg-[#5e9d10] hover:bg-[#5e9d10]/90 text-white;
+    @apply px-5 py-3 rounded-md bg-[#5e9d10] hover:bg-[#5e9d10]/95 text-white;
 }
 
 .cta-secondary-link {
-    @apply px-5 py-3 rounded-md bg-stone-100 hover:bg-stone-100/60;
+    @apply px-5 py-3 rounded-md bg-stone-100 hover:bg-stone-100/90;
 }
