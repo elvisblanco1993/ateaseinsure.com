@@ -52,45 +52,52 @@
             <section class="rounded-lg py-12">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="text-center">
-                        <h2 class="text-base font-semibold text-[#5d9d0f] uppercase tracking-wide">{{__("Partners")}}</h2>
+                        <h2 class="text-base font-semibold text-[#5d9d0f] uppercase tracking-wide">{{ __('Partners') }}</h2>
                         <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-stone-900 sm:text-4xl">
-                            {{__("Our Trusted Network")}}
+                            {{ __('Our Trusted Network') }}
                         </p>
                         <p class="mt-4 max-w-2xl text-stone-700 mx-auto">
-                            {{__("We maintain partnerships with a network of reliable and high-quality service providers, such as
-                            vehicle repair shops, medical services, and home assistance companies, to ensure efficient and
-                            satisfactory solutions for our clients.")}}
+                            {{ __("We maintain partnerships with a network of reliable and high-quality service providers, such as
+                                                        vehicle repair shops, medical services, and home assistance companies, to ensure efficient and
+                                                        satisfactory solutions for our clients.") }}
                         </p>
                     </div>
                     <div class="mt-10">
-                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                        <div class="justify grid grid-cols-2 items-center gap-8 md:grid-cols-3 lg:grid-cols-4">
                             <!-- Logo 1 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/logo-bristol-west-new.svg') }}" alt="Bristol West">
+                                <img class="h-12" src="{{ asset('logos/logo-bristol-west-new.svg') }}"
+                                    alt="Bristol West" />
                             </div>
                             <!-- Logo 2 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/NatGen_all_vert_rgb_pos.png') }}" alt="National General">
+                                <img class="h-12" src="{{ asset('logos/NatGen_all_vert_rgb_pos.png') }}"
+                                    alt="National General" />
                             </div>
                             <!-- Logo 3 -->
                             <div class="flex justify-center">
-                                <img class="h-14 bg-[#01224f] p-1 rounded" src="{{ asset('logos/United_transparent_white.png') }}" alt="United">
+                                <img class="h-14 rounded bg-[#01224f] p-1"
+                                    src="{{ asset('logos/United_transparent_white.png') }}" alt="United" />
                             </div>
                             <!-- Logo 4 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/pearl-holding-logo.png') }}" alt="Pearl Holding">
+                                <img class="h-12" src="{{ asset('logos/pearl-holding-logo.png') }}"
+                                    alt="Pearl Holding" />
                             </div>
+                        </div>
+
+                        <div class="mt-8 justify grid grid-cols-1 items-center gap-8 md:grid-cols-3">
                             <!-- Logo 5 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/kemper.svg') }}" alt="Kemper/Infinity">
+                                <img class="h-12" src="{{ asset('logos/kemper.svg') }}" alt="Kemper/Infinity" />
                             </div>
                             <!-- Logo 6 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/citizens_logo_color.png') }}" alt="Citizens">
+                                <img class="h-12" src="{{ asset('logos/citizens_logo_color.png') }}" alt="Citizens" />
                             </div>
                             <!-- Logo 7 -->
-                            <div class="flex justify-center">
-                                <img class="h-14" src="{{ asset('logos/logo_universal_group.png') }}" alt="Universal">
+                            <div class="last-logos flex justify-center">
+                                <img class="h-14" src="{{ asset('logos/logo_universal_group.png') }}" alt="Universal" />
                             </div>
                         </div>
                     </div>
