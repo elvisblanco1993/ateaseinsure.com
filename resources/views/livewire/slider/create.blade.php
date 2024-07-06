@@ -6,13 +6,17 @@
         <x-slot name="content">
             <div>
                 <x-label for="background">{{ __("Background image") }}</x-label>
-                <x-input id="background" type="file" wire:model="background"
-                    class="mt-1 w-full shadow-none focus:outline-none
-                        file:mr-4 file:py-2 file:px-4 file:rounded
-                        file:border-0 file:text-sm file:font-semibold
-                        file:bg-blue-50 file:text-blue-700
-                        hover:file:bg-blue-100"
-                />
+                <div class="mt-1">
+                    <x-input-file
+                        wire:model="background"
+                        allowImagePreview
+                        imagePreviewMaxHeight="200"
+                        allowFileTypeValidation
+                        acceptedFileTypes="['image/png', 'image/jpg', 'image/webp']"
+                        allowFileSizeValidation
+                        maxFileSize="20mb"
+                    />
+                </div>
                 <x-input-error for="background" />
             </div>
 
@@ -50,7 +54,7 @@
         </x-slot>
         <x-slot name="footer">
             <x-secondary-button wire:click="$toggle('modal')">{{ __("Cancel") }}</x-secondary-button>
-            <x-button wire:click="save">{{ __("Save slide") }}</x-button>
+            <x-button wire:click="save" class="ms-4">{{ __("Save slide") }}</x-button>
         </x-slot>
     </x-dialog-modal>
 </div>

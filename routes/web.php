@@ -18,9 +18,7 @@ Route::middleware([
     config('jetstream.auth_session'),
     'verified',
 ])->prefix('admin')->group(function () {
-    Route::get('/dashboard', function () {
-        return view('dashboard');
-    })->name('dashboard');
-
+    Route::get('/leads', \App\Livewire\Lead\Index::class)->name('lead.index');
+    Route::get('/leads/{lead}', \App\Livewire\Lead\Details::class)->name('lead.details');
     Route::get('/slides', \App\Livewire\Slider\Index::class)->name('slides.index');
 });
