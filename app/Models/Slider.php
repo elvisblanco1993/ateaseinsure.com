@@ -10,4 +10,9 @@ class Slider extends Model
     use HasFactory;
 
     protected $guarded = [];
+
+    protected $casts = [
+        'first_btn' => 'array',
+        'second_btn' => 'array',
+    ];
 }

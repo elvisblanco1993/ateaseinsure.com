@@ -32,29 +32,34 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600">
-                        <th scope="row"
-                            class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
-                            Apple MacBook Pro 17"
-                        </th>
-                        <td class="px-6 py-4">
-                            Silver
-                        </td>
-                        <td class="px-6 py-4">
-                            Laptop
-                        </td>
-                        <td class="px-6 py-4">
-                            $2999
-                        </td>
-                        <td class="px-6 py-4 text-right">
-                            <a href="#"
-                                class="font-medium text-blue-600 dark:text-blue-500 hover:underline"
-                            >{{__("Details")}}</a>
-                        </td>
-                    </tr>
+                    @forelse ($leads as $lead)
+                        <tr @class(["bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-600", "border-b dark:border-gray-700" => !$loop->last])>
+                            <th scope="row"
+                                class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+                                {{$lead->name}}
+                            </th>
+                            <td class="px-6 py-4">
+                                {{$lead->email}}
+                            </td>
+                            <td class="px-6 py-4">
+                                {{$lead->phone}}
+                            </td>
+                            <td class="px-6 py-4">
+                                {{$lead->subject}}
+                            </td>
+                            <td class="px-6 py-4 text-right">
+                                <a href="#"
+                                    class="font-medium text-blue-600 dark:text-blue-500 hover:underline"
+                                >{{__("View details")}}</a>
+                            </td>
+                        </tr>
+                    @empty
+                    @endforelse
                 </tbody>
             </table>
         </div>
-
+        <div class="mt-6">
+            {{ $leads->links() }}
+        </div>
     </div>
 </div>

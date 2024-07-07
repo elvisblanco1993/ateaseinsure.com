@@ -53,6 +53,7 @@ class Create extends Component
             'second_btn' => json_encode([
                 'label' => $this->secondary_btn_label,
                 'link' => $this->secondary_btn_link]),
+            'order' => Slider::count() + 1,
         ]);
 
         session()->flash('flash.banner', 'Slide successfully added!');

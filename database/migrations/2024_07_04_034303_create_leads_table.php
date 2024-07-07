@@ -16,8 +16,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('email');
             $table->string('phone')->nullable();
-            $table->string('')->nullable();
+            $table->string('subject')->nullable();
+            $table->text('details')->nullable();
             $table->timestamps();
+            $table->softDeletes();
         });
     }
 

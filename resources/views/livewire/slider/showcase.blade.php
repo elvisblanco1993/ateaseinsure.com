@@ -11,8 +11,12 @@
                                         <h1 class="text-4xl md:text-6xl font-bold">{{ $slide->title }}</h1>
                                         <p class="mt-3 text-lg md:text-xl">{{ $slide->subtitle }}</p>
                                         <div class="mt-4 flex items-center justify-center md:justify-start space-x-4">
-                                            <a href="{{ $slide->first_btn }}" class="cta-secondary-link text-black">Joder!</a>
-                                            <a href="{{ $slide->first_btn }}" class="cta-link">Joder!</a>
+                                            @if (isset($slide->first_btn['label']))
+                                                <a href="{{ $slide->first_btn['link'] }}" class="cta-secondary-link text-black">{{ $slide->first_btn['label'] }}</a>
+                                            @endif
+                                            @if (isset($slide->second_btn['label']))
+                                                <a href="{{ $slide->second_btn['link'] }}" class="cta-link">{{ $slide->second_btn['label'] }}</a>
+                                            @endif
                                         </div>
                                     </div>
                                 </div>

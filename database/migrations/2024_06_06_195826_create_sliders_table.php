@@ -19,6 +19,7 @@ return new class extends Migration
             $table->string('cta')->nullable();
             $table->json('first_btn')->nullable();
             $table->json('second_btn')->nullable();
+            $table->integer('order');
             $table->timestamps();
         });
     }

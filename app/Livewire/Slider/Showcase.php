@@ -11,7 +11,7 @@ class Showcase extends Component
 
     public function mount()
     {
-        $this->slides = Slider::get();
+        $this->slides = Slider::orderBy('order')->get();
     }
 
     public function render()
