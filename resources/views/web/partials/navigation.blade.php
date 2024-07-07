@@ -1,6 +1,6 @@
 <nav x-data="{ open: false }" class="bg-white text-stone-700 text-sm uppercase">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-[10vh] md:h-24">
+        <div class="flex items-center justify-between h-[10vh]">
             <a wire:navigate href="{{ route('web.home') }}">
                 <x-application-logo/>
             </a>
@@ -37,8 +37,8 @@
                         </svg>
                     </button>
                 </div>
-                <div x-show="open" x-cloak class="absolute md:hidden z-50 inset-0 bg-white/80 backdrop-blur-sm">
-                    <div class="h-16 flex items-center justify-between px-4 sm:px-6">
+                <div x-show="open" x-cloak class="absolute md:hidden z-50 inset-0 bg-white/90 backdrop-blur-lg">
+                    <div class="h-[10vh] flex items-center justify-between px-4 sm:px-6">
                         <a wire:navigate href="{{ route('web.home') }}">
                             <x-application-logo/>
                         </a>

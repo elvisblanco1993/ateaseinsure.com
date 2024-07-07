@@ -3,7 +3,7 @@
         <div class="splide__track size-full">
               <ul class="splide__list size-full">
                 @forelse ($slides as $slide)
-                    <li class="splide__slide size-full bg-cover" style="background-image: url('{{ asset($slide->bg_url) }}')">
+                    <li class="splide__slide size-full bg-cover bg-center" style="background-image: url('{{ asset($slide->bg_url) }}')">
                         <div class="size-full flex items-center bg-black/20 text-white">
                             <div class="size-full max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
                                 <div class="size-full flex items-center justify-center md:justify-start">

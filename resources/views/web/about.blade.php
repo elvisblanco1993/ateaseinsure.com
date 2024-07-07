@@ -24,10 +24,10 @@
             {!! str(File::get(resource_path('markdown/web/about.md')))->markdown() !!}
         </div>
 
-        <div class="mt-12 grid grid-cols-2 gap-8">
+        <div class="mt-12 grid sm:grid-cols-2 gap-8">
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
                 <a href="#">
-                    <img class="w-full rounded-lg sm:rounded-none sm:rounded-l-lg" src="https://flowbite.s3.amazonaws.com/blocks/marketing-ui/avatars/bonnie-green.png" alt="Bonnie Avatar">
+                    <img class="sm:size-64 object-cover aspect-square flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/melba.webp')}}" alt="Bonnie Avatar">
                 </a>
                 <div class="p-5">
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
@@ -61,7 +61,7 @@
             </div>
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
                 <a href="#">
-                    <img class="w-full rounded-lg sm:rounded-none sm:rounded-l-lg" src="https://flowbite.s3.amazonaws.com/blocks/marketing-ui/avatars/bonnie-green.png" alt="Bonnie Avatar">
+                    <img class="sm:size-64 object-cover aspect-square flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/kelly.webp')}}" alt="Bonnie Avatar">
                 </a>
                 <div class="p-5">
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
