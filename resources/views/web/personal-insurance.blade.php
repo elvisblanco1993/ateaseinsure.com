@@ -23,10 +23,10 @@
         <section class="py-12">
             <div class="grid md:grid-cols-2 items-center gap-8">
                 {{-- Auto Insurance --}}
-                <div id="auto" class="py-6 text-justify">
-                    <h2 class="text-2xl font-bold">{{ __("Auto Insurance") }}</h2>
+                <div x-data="{ open: false }" id="auto" class="py-6 text-justify" x-transition>
+                    <h2 class="text-3xl font-bold">{{ __("Auto Insurance") }}</h2>
                     <p class="mt-3">{{ __("Comprehensive protection designed to cover a wide range of risks and situations related to driving your vehicles. Our primary goal is to provide peace of mind and financial security to car owners in case of accidents, theft, or other unforeseen events.") }}</p>
-                    <div x-data="{ open: false }" class="mt-6" x-transition>
+                    <div class="mt-6">
                         <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
                         <ul x-show="open" x-transition x-cloak class="mt-3 space-y-2">
                             <li><span class="font-semibold">Liability Coverage</span>: Covers damages caused to third parties in the event of an accident where the insured is at fault, including bodily injuries and property damage.</li>
@@ -52,7 +52,7 @@
                 </div>
 
                 <div id="auto" class="py-6 text-justify">
-                    <h2 class="text-2xl font-bold">{{ __("Motorcycle Insurance") }}</h2>
+                    <h2 class="text-3xl font-bold">{{ __("Motorcycle Insurance") }}</h2>
                     <p class="mt-3">{{ __("Specifically designed protection for motorcycle owners, offering coverage against a variety of risks and situations that may arise while riding these vehicles.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>
                         <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
@@ -69,7 +69,7 @@
 
                 {{-- Condo Insurance --}}
                 <div id="auto" class="py-6 text-justify">
-                    <h2 class="text-2xl font-bold">{{ __("Condo Insurance") }}</h2>
+                    <h2 class="text-3xl font-bold">{{ __("Condo Insurance") }}</h2>
                     <p class="mt-3">{{ __("Protection designed for condominium unit owners. Unlike traditional home insurance, which covers the entire structure of a house, condo insurance focuses on protecting the individual unit and the personal assets of the owner within the condo.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>
                         <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
@@ -97,7 +97,7 @@
                 </div>
 
                 <div id="auto" class="py-6 text-justify">
-                    <h2 class="text-2xl font-bold">{{ __("Renters Insurance") }}</h2>
+                    <h2 class="text-3xl font-bold">{{ __("Renters Insurance") }}</h2>
                     <p class="mt-3">{{ __("Protection designed for tenants living in rented properties, whether apartments, houses, or any other type of rental housing. This type of insurance provides coverage for the tenant's personal belongings and offers protection against various risks and unforeseen events.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>
                         <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
