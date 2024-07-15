@@ -6,14 +6,14 @@
             </a>
 
             <div class="hidden md:flex items-center space-x-6 text-stone-600">
+                <a wire:navigate href="{{ route('web.about') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
+                    {{ __("About Us") }}
+                </a>
                 <a wire:navigate href="{{ route('web.personal-insurance') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.personal-insurance')])>
                     {{ __("Personal Insurance") }}
                 </a>
                 <a wire:navigate href="{{ route('web.commercial-insurance') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.commercial-insurance')])>
                     {{ __("Commercial Insurance") }}
-                </a>
-                <a wire:navigate href="{{ route('web.about') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.about')])>
-                    {{ __("About Us") }}
                 </a>
                 <a wire:navigate href="{{ route('web.quote') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.quote')])>
                     {{ __("Get a Quote") }}
@@ -22,7 +22,7 @@
 
             <div class="hidden md:block font-semibold text-right">
                 <small class="text-stone-600">{{ __("Speak with an agent") }}</small>
-                <a wire:navigate href="tel:+19999999999" class="block text-lg font-semibold text-[#5c9c0d]">(999) 999-9999</a>
+                <a wire:navigate href="tel:+19549898552" class="block text-lg font-semibold text-[#5c9c0d]">(954) 989-8552</a>
             </div>
 
             {{-- Mobile menu --}}
@@ -51,14 +51,14 @@
 
                     <div class="mt-6 px-4 sm:px-6 space-y-3">
                         {{-- Menu Links --}}
+                        <a wire:navigate href="{{ route('web.about') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
+                            {{ __("About Us") }}
+                        </a>
                         <a wire:navigate href="{{ route('web.personal-insurance') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Personal Insurance") }}
                         </a>
                         <a wire:navigate href="{{ route('web.commercial-insurance') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Commercial Insurance") }}
-                        </a>
-                        <a wire:navigate href="{{ route('web.about') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
-                            {{ __("About Us") }}
                         </a>
                         <a wire:navigate href="{{ route('web.quote') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Get a Quote") }}

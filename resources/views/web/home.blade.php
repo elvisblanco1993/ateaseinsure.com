@@ -15,14 +15,17 @@
         {{-- About --}}
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 items-center gap-4 md:gap-8 py-12">
             <div class="col-span-2 md:col-span-1">
-                <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                <img src="{{ asset('static/melba-full.webp') }}"
                     alt="{{ __('Owner photo') }}"
-                    class="w-full md:w-2/3 h-auto mx-auto rounded-xl hover:shadow-xl hover:shadow-green-100">
+                    class="w-full aspect-[9/10] object-cover mx-auto rounded-xl hover:shadow-xl hover:shadow-green-100">
             </div>
-            <div class="col-span-2 md:col-span-1 max-w-full">
-                <p>{{ __('Welcome to AT EASE, your trusted partner in home and business insurance in Pembroke Pines, Florida since 2021. Our mission is to provide our clients with the protection and security they deserve. We have a team of insurance experts committed to providing you with exceptional and personalized service, advising you every step of the way to ensure you get the best coverage possible.') }}
-                </p>
-                <div class="mt-6 flex items-center space-x-4">
+            <div class="col-span-2 md:col-span-1 max-w-full text-center">
+                <p class="mt-3">Welcome to <span class="font-bold uppercase text-[#5e9d10]">AT EASE INSURANCE</span>.</p>
+                <p class="mt-3">{{ __("Your trusted partner in home and business insurance") }}</p>
+                <p class="mt-3">{{ __("Located In Pembroke Pines, Florida since 2021.") }}</p>
+                <p class="mt-3">{{ __("Our mission is to provide our clients with the protection and security they deserve.") }}</p>
+                <p class="mt-3">{{ __("We have a team of insurance experts committed to providing you with exceptional and personalized service, advising you every step of the way to ensure you get the best coverage possible.") }}</p>
+                <div class="mt-6 flex items-center justify-center space-x-4">
                     <a href="{{ route('web.personal-insurance') }}" class="cta-secondary-link">{{ __('Learn more') }}</a>
                     <a href="{{ route('web.quote') }}" class="cta-link">{{ __('Get a quote') }}</a>
                 </div>
@@ -36,12 +39,33 @@
                 <h2 class="text-3xl font-black">{{ __('Discover the Benefits of Our Service') }}</h2>
 
                 <div class="mt-6 space-y-2">
-                    {!! str(File::get(resource_path('markdown/web/benefits.md')))->markdown() !!}
+                    <ul class="list list-disc space-y-2">
+                        <li>
+                            <strong>Flexible Plans</strong>
+                            <p>We offer flexible plans tailored to the specific needs of each client, providing customizable and adjustable coverage options.</p>
+                        </li>
+                        <li>
+                            <strong>Expert Advisors</strong>
+                            <p>Our team of expert advisors guides clients in selecting the best coverage, offering personalized recommendations and advice.</p>
+                        </li>
+                        <li>
+                            <strong>Streamlined Processes</strong>
+                            <p>We streamline your application processes, policy issuance, and claims handling with advanced technological tools.</p>
+                        </li>
+                        <li>
+                            <strong>High-Quality Customer Service</strong>
+                            <p>We guarantee high-quality customer service with fast response times, personalized attention, and effective solutions to any queries or issues that may arise.</p>
+                        </li>
+                        <li>
+                            <strong>Transparent Interactions</strong>
+                            <p>We promote transparency in all interactions, from communicating policy terms to handling claims, building a lasting, trustworthy relationship with our clients.</p>
+                        </li>
+                    </ul>
                 </div>
             </div>
             <div class="col-span-2 md:col-span-1 aspect-video md:aspect-[9/10]">
                 <video loop muted autoplay class="rounded-lg h-full w-full object-cover">
-                    <source src="https://videos.pexels.com/video-files/2519660/2519660-hd_1280_720_24fps.mp4"
+                    <source src="https://videos.pexels.com/video-files/14190071/14190071-uhd_2560_1440_24fps.mp4"
                         type="video/mp4">
                 </video>
             </div>
@@ -66,12 +90,12 @@
                         <div class="justify grid grid-cols-2 items-center gap-8 md:grid-cols-3 lg:grid-cols-4">
                             <!-- Logo 1 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/logo-bristol-west-new.svg') }}"
+                                <img class="h-14" src="{{ asset('logos/bristol-west.png') }}"
                                     alt="Bristol West" />
                             </div>
                             <!-- Logo 2 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/NatGen_all_vert_rgb_pos.png') }}"
+                                <img class="h-14" src="{{ asset('logos/NatGen_all_vert_rgb_pos.png') }}"
                                     alt="National General" />
                             </div>
                             <!-- Logo 3 -->
@@ -81,7 +105,7 @@
                             </div>
                             <!-- Logo 4 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/pearl-holding-logo.png') }}"
+                                <img class="h-14" src="{{ asset('logos/pearl-holding-logo.png') }}"
                                     alt="Pearl Holding" />
                             </div>
                         </div>
@@ -89,15 +113,15 @@
                         <div class="mt-8 justify grid grid-cols-1 items-center gap-8 md:grid-cols-3">
                             <!-- Logo 5 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/kemper.svg') }}" alt="Kemper/Infinity" />
+                                <img class="h-8" src="{{ asset('logos/kemper.svg') }}" alt="Kemper/Infinity" />
                             </div>
                             <!-- Logo 6 -->
                             <div class="flex justify-center">
-                                <img class="h-12" src="{{ asset('logos/citizens_logo_color.png') }}" alt="Citizens" />
+                                <img class="h-14" src="{{ asset('logos/citizens_logo_color.png') }}" alt="Citizens" />
                             </div>
                             <!-- Logo 7 -->
                             <div class="last-logos flex justify-center">
-                                <img class="h-14" src="{{ asset('logos/logo_universal_group.png') }}" alt="Universal" />
+                                <img class="h-14 bg-[#005188] p-1" src="{{ asset('logos/logo_universal_group.png') }}" alt="Universal" />
                             </div>
                         </div>
                     </div>
