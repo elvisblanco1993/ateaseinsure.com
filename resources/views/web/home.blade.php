@@ -27,7 +27,7 @@
                 <p class="mt-3">{{ __("We have a team of insurance experts committed to providing you with exceptional and personalized service, advising you every step of the way to ensure you get the best coverage possible.") }}</p>
                 <div class="mt-6 flex items-center justify-center space-x-4">
                     <a href="{{ route('web.personal-insurance') }}" class="cta-secondary-link">{{ __('Learn more') }}</a>
-                    <a href="{{ route('web.quote') }}" class="cta-link">{{ __('Get a quote') }}</a>
+                    <a href="{{ route('web.contact') }}" class="cta-link">{{ __('Get a quote') }}</a>
                 </div>
             </div>
         </section>

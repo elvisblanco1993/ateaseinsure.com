@@ -1,7 +1,7 @@
 @extends('layouts.web')
 {{-- SEO --}}
 @section('title', 'What we offer - Commercial Insurance')
-@section('meta-description', 'Learn more about our company and our mission.')
+@section('meta-description', '')
 
 {{-- Page Content --}}
 @section('content')
@@ -22,23 +22,38 @@
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <section class="py-12">
             <div class="grid md:grid-cols-2 items-center gap-8">
-                {{-- Small General Liability --}}
+
+                {{-- Comercial Auto/Trucking --}}
                 <div id="auto" class="py-6 text-justify">
-                    <h2 class="text-2xl font-bold">{{ __("Small General Liability Insurance") }}</h2>
-                    <p class="mt-3">{{ __("") }}</p>
-                    <div x-data="{ open: false }" class="mt-6" x-transition>
-                        <button @click="open = !open" class="border-l-4 pl-2 font-medium border-black">{{__("Basic Coverage")}}</button>
-                        <ul x-show="open" x-transition x-cloak class="mt-3 space-y-2">
-                            <li><span class="font-semibold"></span>: </li>
-                            <li><span class="font-semibold"></span>: </li>
-                            <li><span class="font-semibold"></span>: </li>
-                            <li><span class="font-semibold"></span>: </li>
-                            <li><span class="font-semibold"></span>: </li>
-                            <li><span class="font-semibold"></span>: </li>
-                        </ul>
-                    </div>
+                    <h2 class="text-3xl font-bold">{{ __("Commercial Auto/Trucking Insurance") }}</h2>
+                    <p class="mt-3">{{ __("Commercial Auto/Trucking insurance (Commercial Vehicles and Trucks Insurance) offers comprehensive coverage for vehicles used in commercial activities. This type of insurance is crucial for businesses that rely on transportation for their daily operations, ensuring that their vehicles and drivers are protected against various risks on the road.") }}</p>
+                    <a wire:navigate href="{{ route('web.auto-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
                 </div>
-                <div class="">
+                <div id="commercial-auto">
+                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                        alt=""
+                        class="h-full w-full object-cover aspect-[9/10]">
+                </div>
+
+                {{-- Small General Liability --}}
+                <div id="small-general-liability">
+                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                        alt=""
+                        class="h-full w-full object-cover aspect-[9/10]">
+                </div>
+                <div id="auto" class="py-6 text-justify">
+                    <h2 class="text-3xl font-bold">{{ __("General Liability Insurance") }}</h2>
+                    <p class="mt-3">{{ __("Commercial Property Insurance is designed to protect your business's physical assets, including the building, equipment, and inventory. This type of insurance is essential for any business that owns or leases properties, as it provides financial protection against a variety of risks that can cause significant losses.") }}</p>
+                    <a wire:navigate href="{{ route('web.general-liability-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
+                </div>
+
+                {{-- Professional Liability --}}
+                <div id="auto" class="py-6 text-justify">
+                    <h2 class="text-3xl font-bold">{{ __("Professional Liability Insurance") }}</h2>
+                    <p class="mt-3">{{ __("Professional Liability Insurance, also known as Errors & Omissions Insurance (E&O), is designed to protect professionals and businesses against third-party claims alleging negligence, errors, or omissions in the provision of professional services. This insurance is essential for any business that offers services based on professional knowledge and expertise.") }}</p>
+                    <a wire:navigate href="{{ route('web.professional-liability-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
+                </div>
+                <div id="commercial-auto">
                     <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10]">

@@ -15,8 +15,8 @@
                 <a wire:navigate href="{{ route('web.commercial-insurance') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.commercial-insurance')])>
                     {{ __("Commercial Insurance") }}
                 </a>
-                <a wire:navigate href="{{ route('web.quote') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.quote')])>
-                    {{ __("Get a Quote") }}
+                <a wire:navigate href="{{ route('web.contact') }}" @class(['font-semibold hover:text-[#5c9c0d] transition-all', 'text-[#5c9c0d]' => request()->routeIs('web.contact')])>
+                    {{ __("Contact us") }}
                 </a>
             </div>
 
@@ -60,8 +60,8 @@
                         <a wire:navigate href="{{ route('web.commercial-insurance') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                             {{ __("Commercial Insurance") }}
                         </a>
-                        <a wire:navigate href="{{ route('web.quote') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
-                            {{ __("Get a Quote") }}
+                        <a wire:navigate href="{{ route('web.contact') }}" class="block w-full text-base font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
+                            {{ __("Contact us") }}
                         </a>
                     </div>
                 </div>

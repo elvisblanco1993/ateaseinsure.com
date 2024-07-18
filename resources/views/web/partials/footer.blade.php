@@ -1,5 +1,5 @@
 <footer class="bg-stone-100 text-stone-700 text-base">
-    <div class="py-6 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 uppercase">
             <div class="col-span-1">
                 <a href="{{ route('web.home') }}" wire:navigate>
@@ -9,26 +9,24 @@
             <div class="col-span-1">
                 <div class="font-bold">{{__("Personal Insurance")}}</div>
                 <ul class="mt-3 space-y-2">
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#home">{{ __("Home") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#auto">{{ __("Auto") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#motorcycle">{{ __("Motorcycle") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#renters">{{ __("Renters") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#condo">{{ __("Condo") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#auto">{{ __("Auto") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#motorcycle">{{ __("Motorcycle") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#condo">{{ __("Condo") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#renters">{{ __("Renters") }}</a></li>
                 </ul>
             </div>
 
             <div class="col-span-1">
                 <div class="font-bold">{{ __("Commercial Insurance") }}</div>
                 <ul class="mt-3 space-y-2">
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#small-general-liability">{{ __("Small General Liability") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#commercial-auto">{{ __("Commercial Auto/Trucking") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#commercial-property">{{ __("Commercial Property") }}</a></li>
-                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}#professional-liability">{{ __("Professional Liability") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.commercial-insurance') }}?#commercial-auto">{{ __("Commercial Auto/Trucking") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.commercial-insurance') }}?#small-general-liability">{{ __("General Liability") }}</a></li>
+                    <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.commercial-insurance') }}?#professional-liability">{{ __("Professional Liability") }}</a></li>
                 </ul>
             </div>
         </div>
     </div>
-    <div class="py-6 bg-[#0069ad] text-white">
+    <div class="py-12 bg-[#0069ad] text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 gap-8">
                 <div class="col-span-2 md:col-span-1">
@@ -91,5 +89,14 @@
                 </div>
             </div>
         </div>
+    </div>
+    <div class="bg-black text-gray-200 py-2 text-sm text-center space-x-1">
+        <a href="{{ route('policy.show') }}" class="hover:underline">Privacy Policy</a>
+        <span class="font-bold">&middot;</span>
+        <a href="{{ route('terms.show') }}" class="hover:underline">Terms & Conditions</a>
+        <span class="font-bold">&middot;</span>
+        <span>At Ease Insurance &copy; {{ today()->format('Y') }}</span>
+        <span class="font-bold">&middot;</span>
+        <a target="elvisbg.dev" href="https://elvisbg.dev/?utm_source=atease&utm_medium=organic&utm_campaign=customer+website&utm_content=footer_link" class="underline">Website designed by elvisbg.dev</a>
     </div>
 </footer>

@@ -8,7 +8,7 @@
                 {{ __("Discover tailored insurance solutions that meet your needs. Request a free quote now and ensure peace of mind with reliable coverage.") }}
             </p>
             <div class="mt-8">
-                <a href="{{ route('web.quote') }}" wire:navigate
+                <a href="{{ route('web.contact') }}" wire:navigate
                     class="inline-flex items-center space-x-3 bg-[#5e9d10] text-white font-semibold py-3 px-6 rounded-md shadow hover:bg-[#5e9d10]/90"
                 >
                     <span>{{__("Request Your Free Quote")}}</span>

@@ -38,20 +38,20 @@
                         </ul>
                     </div>
                 </div>
-                <div class="">
+                <div id="auto">
                     <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10]">
                 </div>
 
                 {{-- Motorcycle Insurance --}}
-                <div class="">
+                <div id="motorcycle">
                     <img src="https://images.pexels.com/photos/20637886/pexels-photo-20637886/free-photo-of-motorcycle-gauges-and-mirror.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10]">
                 </div>
 
-                <div id="auto" class="py-6 text-justify">
+                <div class="py-6 text-justify">
                     <h2 class="text-3xl font-bold">{{ __("Motorcycle Insurance") }}</h2>
                     <p class="mt-3">{{ __("Specifically designed protection for motorcycle owners, offering coverage against a variety of risks and situations that may arise while riding these vehicles.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>
@@ -68,7 +68,7 @@
                 </div>
 
                 {{-- Condo Insurance --}}
-                <div id="auto" class="py-6 text-justify">
+                <div class="py-6 text-justify">
                     <h2 class="text-3xl font-bold">{{ __("Condo Insurance") }}</h2>
                     <p class="mt-3">{{ __("Protection designed for condominium unit owners. Unlike traditional home insurance, which covers the entire structure of a house, condo insurance focuses on protecting the individual unit and the personal assets of the owner within the condo.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>
@@ -83,20 +83,20 @@
                         </ul>
                     </div>
                 </div>
-                <div class="">
+                <div id="condo">
                     <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/12]">
                 </div>
 
                 {{-- Renters Insurance --}}
-                <div class="">
+                <div id="renters">
                     <img src="https://images.pexels.com/photos/4246197/pexels-photo-4246197.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10]">
                 </div>
 
-                <div id="auto" class="py-6 text-justify">
+                <div class="py-6 text-justify">
                     <h2 class="text-3xl font-bold">{{ __("Renters Insurance") }}</h2>
                     <p class="mt-3">{{ __("Protection designed for tenants living in rented properties, whether apartments, houses, or any other type of rental housing. This type of insurance provides coverage for the tenant's personal belongings and offers protection against various risks and unforeseen events.") }}</p>
                     <div x-data="{ open: false }" class="mt-6" x-transition>

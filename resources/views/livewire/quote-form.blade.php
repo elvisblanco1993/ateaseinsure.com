@@ -7,12 +7,12 @@
 <form wire:submit.prevent="save">
     <div class="">
         <x-label for="name">{{ __("Full name") }}</x-label>
-        <x-input id="name" type="text" wire:model="name" class="mt-1 w-full py-3" autofocus />
+        <x-input id="name" type="text" wire:model="name" class="mt-1 w-full py-3" placeholder="John Smith" autofocus />
         <x-input-error for="name" />
     </div>
     <div class="mt-4">
         <x-label for="email">{{ __("Email address") }}</x-label>
-        <x-input id="email" type="email" wire:model="email" class="mt-1 w-full py-3"/>
+        <x-input id="email" type="email" wire:model="email" class="mt-1 w-full py-3" placeholder="john@example.com" />
         <x-input-error for="email" />
     </div>
     <div class="mt-4">
