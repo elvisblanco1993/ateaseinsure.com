@@ -5,7 +5,7 @@
 
 {{-- Page Content --}}
 @section('content')
-    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('backgrounds/scott-graham-OQMZwNd3ThU-unsplash.webp') }}')">
+    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('static/pexels-gabby-k-personal.webp') }}')">
         <div class="w-full bg-stone-900/80 text-white py-12 md:py-24">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h1 class="text-4xl font-bold">{{ __("Personal Insurance") }}</h1>
@@ -39,16 +39,16 @@
                     </div>
                 </div>
                 <div id="auto">
-                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/benjamin-child-auto.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
 
                 {{-- Motorcycle Insurance --}}
                 <div id="motorcycle">
-                    <img src="https://images.pexels.com/photos/20637886/pexels-photo-20637886/free-photo-of-motorcycle-gauges-and-mirror.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/pexels-moto.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
 
                 <div class="py-6 text-justify">
@@ -84,16 +84,16 @@
                     </div>
                 </div>
                 <div id="condo">
-                    <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/pexels-chaitaastic-condo.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/12]">
+                        class="h-full w-full object-cover aspect-[9/12] rounded-xl">
                 </div>
 
                 {{-- Renters Insurance --}}
                 <div id="renters">
                     <img src="https://images.pexels.com/photos/4246197/pexels-photo-4246197.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
 
                 <div class="py-6 text-justify">

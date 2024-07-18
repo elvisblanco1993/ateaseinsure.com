@@ -5,7 +5,7 @@
 
 {{-- Page Content --}}
 @section('content')
-    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('backgrounds/scott-graham-OQMZwNd3ThU-unsplash.webp') }}')">
+    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('static/pexels-thirdman-professional.webp') }}')">
         <div class="w-full bg-stone-900/80 text-white py-12 md:py-24">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h1 class="text-4xl font-bold">{{ __("Professional Liability Insurance") }}</h1>

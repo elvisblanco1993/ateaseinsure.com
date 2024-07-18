@@ -5,7 +5,7 @@
 
 {{-- Page Content --}}
 @section('content')
-    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('backgrounds/scott-graham-OQMZwNd3ThU-unsplash.webp') }}')">
+    <header class="w-full bg-cover bg-center" style="background-image: url('{{ asset('static/pexels-pixabay-business.webp') }}')">
         <div class="w-full bg-stone-900/80 text-white py-12 md:py-24">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h1 class="text-4xl font-bold">{{ __("Commercial Insurance") }}</h1>
@@ -30,16 +30,16 @@
                     <a wire:navigate href="{{ route('web.auto-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
                 </div>
                 <div id="commercial-auto">
-                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/pexels-quintingellar-truck.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
 
                 {{-- Small General Liability --}}
                 <div id="small-general-liability">
-                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/pexels-pixabay-business.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
                 <div id="auto" class="py-6 text-justify">
                     <h2 class="text-3xl font-bold">{{ __("General Liability Insurance") }}</h2>
@@ -54,9 +54,9 @@
                     <a wire:navigate href="{{ route('web.professional-liability-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
                 </div>
                 <div id="commercial-auto">
-                    <img src="https://images.pexels.com/photos/787472/pexels-photo-787472.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                    <img src="{{ asset('static/pexels-thirdman-professional.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10]">
+                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
             </div>
         </section>
