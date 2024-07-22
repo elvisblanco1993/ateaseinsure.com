@@ -1,7 +1,7 @@
 <div>
     @if ($complete)
         <div class="bg-green-100 rounded-lg px-6 py-9">
-            <p>{{ __("Thank you for reaching out to us. We will be in touch shortly to follow up with your inquiry. In the meantime, if you have any additional questions or need further assistance, please don't hesitate to let us know. Your satisfaction is our priority, and we look forward to assisting you soon.") }}</p>
+            <p class="text-lg font-medium text-green-900">{!! __("Thank you for reaching out to us. <br>We will be in touch shortly to follow up with your inquiry. <br>In the meantime, if you have any additional questions or need further assistance, please don't hesitate to let us know. Your satisfaction is our priority, and we look forward to assisting you soon.") !!}</p>
         </div>
     @else
         <form wire:submit.prevent="save" wire:recaptcha>
@@ -68,6 +68,4 @@
             <button type="submit" class="mt-4 block w-full text-center px-5 py-4 bg-[#5c9c0d] text-white font-medium uppercase tracking-wide rounded-md">{{ __("Submit Inquiry") }}</button>
         </form>
     @endif
-
-    @livewireRecaptcha
 </div>

@@ -16,6 +16,7 @@
 
         <!-- Styles -->
         @livewireStyles
+        @livewireRecaptcha
     </head>
     <body class="font-sans text-gray-900 antialiased">
         @include('web.partials.navigation')

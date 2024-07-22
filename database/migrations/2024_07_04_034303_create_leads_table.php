@@ -20,7 +20,6 @@ return new class extends Migration
             $table->string('request_type');
             $table->string('insurance_type');
             $table->string('availability')->nullable();
-            $table->string('subject')->nullable();
             $table->text('details')->nullable();
             $table->timestamps();
             $table->softDeletes();

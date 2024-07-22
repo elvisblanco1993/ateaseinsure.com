@@ -5,16 +5,19 @@ namespace App\Livewire;
 use App\Models\Lead;
 use Livewire\Component;
 use DutchCodingCompany\LivewireRecaptcha\ValidatesRecaptcha;
+use Illuminate\Support\Facades\Log;
+use Laravel\Jetstream\InteractsWithBanner;
 
 class QuoteForm extends Component
 {
+    use InteractsWithBanner;
+
     public string $gRecaptchaResponse;
 
     public $name;
     public $email;
     public $phone;
     public $address;
-    public $subject;
     public $details;
     public $request_type;
     public $insurance_type;
@@ -38,27 +41,26 @@ class QuoteForm extends Component
             'name' => 'required|string',
             'email' => 'required|email:rfs,dns|unique:leads,email',
             'phone' => 'required|string',
-            'subject' => 'required|string|unique:leads,subject',
             'request_type' => 'required',
             'insurance_type' => 'required',
         ]);
 
-        Lead::updateOrCreate(
-            [
-                'email' => $this->email,
-            ], [
+        try {
+            Lead::create([
                 'name' => $this->name,
+                'email' => $this->email,
                 'phone' => $this->phone,
                 'address' => $this->address,
-                'subject' => $this->subject,
                 'details' => $this->details,
                 'request_type' => $this->request_type,
                 'insurance_type' => $this->insurance_type,
                 'availability' => $this->availability,
-            ]
-        );
+            ]);
+            session(['success' => 1]);
+        } catch (\Throwable $th) {
+            Log::error($th);
+        }
 
-        session(['success' => 1]);
         $this->redirect(url()->previous(), navigate: true);
     }
 }
