@@ -34,7 +34,7 @@
                         <a href="#">Melba Solano</a>
                     </h3>
                     <span class="text-gray-500">Founder & Owner</span>
-                    <p class="mt-3 mb-4 font-light text-gray-500">A 2-3 sentences biography. Keep it short and sweet</p>
+                    <p class="mt-3 mb-4 font-light text-gray-500">Leading the company with her expertise in accounting and entrepreneurial spirit, she promotes financial innovation and ensures efficiency and transparency in its business operations.</p>
                 </div>
             </div>
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
@@ -45,7 +45,7 @@
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
                         <a href="#">Kelly Chavarria</a>
                     </h3>
-                    <span class="text-gray-500">Insurance Agent</span>
+                    <span class="text-gray-500">Licensed Insurance Agent</span>
                     <p class="mt-3 mb-4 font-light text-gray-500 text-justify">With over 16 years of experience, she helps protect families with personalized insurance advice. Reach out for guidance on the best coverage options for your budget and needs.</p>
                 </div>
             </div>
