@@ -27,7 +27,7 @@
                 <div id="auto" class="py-6 text-justify">
                     <h2 class="text-3xl font-bold">{{ __("Commercial Auto/Trucking Insurance") }}</h2>
                     <p class="mt-3">{{ __("Commercial Auto/Trucking insurance (Commercial Vehicles and Trucks Insurance) offers comprehensive coverage for vehicles used in commercial activities. This type of insurance is crucial for businesses that rely on transportation for their daily operations, ensuring that their vehicles and drivers are protected against various risks on the road.") }}</p>
-                    <a wire:navigate href="{{ route('web.auto-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
+                    <a wire:navigate href="{{ route('web.truck-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
                 </div>
                 <div id="commercial-auto">
                     <img src="{{ asset('static/pexels-quintingellar-truck.webp') }}"

@@ -12,13 +12,18 @@ class QuoteForm extends Component
     public $phone;
     public $subject;
     public $details;
+    public $request_type;
+    public $insurance_type;
+    public $availability;
 
     public $complete = false;
 
     public function render()
     {
         $this->complete = session('success') && session('success') === 1 ? true : false;
-        session()->flush();
+        if ($this->complete) {
+            session()->flush();
+        }
         return view('livewire.quote-form');
     }
 
@@ -29,6 +34,8 @@ class QuoteForm extends Component
             'email' => 'required|email:rfs,dns|unique:leads,email',
             'phone' => 'required|string',
             'subject' => 'required|string|unique:leads,subject',
+            'request_type' => 'required',
+            'insurance_type' => 'required',
         ]);
 
         Lead::updateOrCreate(

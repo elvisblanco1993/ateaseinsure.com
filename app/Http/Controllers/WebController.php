@@ -28,7 +28,7 @@ class WebController extends Controller
 
     public function autoInsurance()
     {
-        return view('web.auto-insurance');
+        return view('web.truck-insurance');
     }
 
     public function generalInsurance()
