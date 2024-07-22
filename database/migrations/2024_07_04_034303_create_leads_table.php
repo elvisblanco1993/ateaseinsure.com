@@ -16,6 +16,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('email');
             $table->string('phone')->nullable();
+            $table->string('address')->nullable();
+            $table->string('request_type');
+            $table->string('insurance_type');
+            $table->string('availability')->nullable();
             $table->string('subject')->nullable();
             $table->text('details')->nullable();
             $table->timestamps();

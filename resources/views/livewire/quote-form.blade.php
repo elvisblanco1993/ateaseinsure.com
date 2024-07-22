@@ -4,7 +4,7 @@
             <p>{{ __("Thank you for reaching out to us. We will be in touch shortly to follow up with your inquiry. In the meantime, if you have any additional questions or need further assistance, please don't hesitate to let us know. Your satisfaction is our priority, and we look forward to assisting you soon.") }}</p>
         </div>
     @else
-        <form wire:submit.prevent="save">
+        <form wire:submit.prevent="save" wire:recaptcha>
             @csrf
             <div class="">
                 <x-label for="name">{{ __("Name") }}</x-label>
@@ -62,7 +62,12 @@
 
             <small class="mt-4 block">{{ __("By submitting this form, you agree to receive communications from us regarding your inquiry. Your information may be shared with insurance companies to provide you with the best service and accurate quotes. Please do not include any sensitive personal information such as social security numbers, credit card details, or medical information. For more information, please review our Privacy Policy.") }}</small>
 
+            @if($errors->has('gRecaptchaResponse'))
+                <div class="text-red-600 mt-3">{{ $errors->first('gRecaptchaResponse') }}</div>
+            @endif
             <button type="submit" class="mt-4 block w-full text-center px-5 py-4 bg-[#5c9c0d] text-white font-medium uppercase tracking-wide rounded-md">{{ __("Submit Inquiry") }}</button>
         </form>
     @endif
+
+    @livewireRecaptcha
 </div>

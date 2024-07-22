@@ -4,12 +4,16 @@ namespace App\Livewire;
 
 use App\Models\Lead;
 use Livewire\Component;
+use DutchCodingCompany\LivewireRecaptcha\ValidatesRecaptcha;
 
 class QuoteForm extends Component
 {
+    public string $gRecaptchaResponse;
+
     public $name;
     public $email;
     public $phone;
+    public $address;
     public $subject;
     public $details;
     public $request_type;
@@ -27,6 +31,7 @@ class QuoteForm extends Component
         return view('livewire.quote-form');
     }
 
+    #[ValidatesRecaptcha]
     public function save()
     {
         $this->validate([
@@ -41,10 +46,15 @@ class QuoteForm extends Component
         Lead::updateOrCreate(
             [
                 'email' => $this->email,
-                'subject' => $this->subject,
             ], [
                 'name' => $this->name,
                 'phone' => $this->phone,
+                'address' => $this->address,
+                'subject' => $this->subject,
+                'details' => $this->details,
+                'request_type' => $this->request_type,
+                'insurance_type' => $this->insurance_type,
+                'availability' => $this->availability,
             ]
         );
 
