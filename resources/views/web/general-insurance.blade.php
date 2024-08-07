@@ -6,7 +6,7 @@
 {{-- Page Content --}}
 @section('content')
     <header class="w-full bg-cover bg-center"
-        style="background-image: url('{{ asset('static/pexels-pixabay-business.webp') }}')">
+        style="background-image: url('{{ asset('static/contract-buildings.webp') }}')">
         <div class="w-full bg-stone-900/80 text-white py-12 md:py-24">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h1 class="text-4xl font-bold">{{ __('General Liability Insurance') }}</h1>

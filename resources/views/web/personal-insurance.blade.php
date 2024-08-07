@@ -39,7 +39,7 @@
                     </div>
                 </div>
                 <div id="auto">
-                    <img src="{{ asset('static/benjamin-child-auto.webp') }}"
+                    <img src="{{ asset('static/red-car-hands.webp') }}"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
@@ -84,9 +84,9 @@
                     </div>
                 </div>
                 <div id="condo">
-                    <img src="{{ asset('static/pexels-chaitaastic-condo.webp') }}"
+                    <img src="{{ asset('static/family-condo.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/12] rounded-xl">
+                        class="h-full w-full object-left object-cover aspect-[9/12] rounded-xl">
                 </div>
 
                 {{-- Renters Insurance --}}

@@ -30,14 +30,14 @@
                     <a wire:navigate href="{{ route('web.truck-insurance') }}" class="inline-block mt-6 cta-link">{{ __("Learn more") }} &rightarrow;</a>
                 </div>
                 <div id="commercial-auto">
-                    <img src="{{ asset('static/pexels-quintingellar-truck.webp') }}"
+                    <img src="{{ asset('static/trucks.webp') }}"
                         alt=""
-                        class="h-full w-full object-cover aspect-[9/10] rounded-xl">
+                        class="h-full w-full object-cover object-center aspect-[9/10] rounded-xl">
                 </div>
 
                 {{-- Small General Liability --}}
                 <div id="small-general-liability">
-                    <img src="{{ asset('static/pexels-pixabay-business.webp') }}"
+                    <img src="{{ asset('static/contract-buildings.webp') }}"
                         alt=""
                         class="h-full w-full object-cover aspect-[9/10] rounded-xl">
                 </div>
