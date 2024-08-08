@@ -7,17 +7,17 @@
         <form wire:submit.prevent="save" wire:recaptcha>
             @csrf
             <div class="">
-                <x-label for="name">{{ __("Name") }}</x-label>
+                <x-label for="name">{{ __("Name") }} <span class="text-red-500">*</span></x-label>
                 <x-input id="name" type="text" wire:model="name" class="mt-1 w-full py-3" placeholder="John Smith" autofocus />
                 <x-input-error for="name" />
             </div>
             <div class="mt-4">
-                <x-label for="phone">{{ __("Contact Phone") }}</x-label>
+                <x-label for="phone">{{ __("Contact Phone") }} <span class="text-red-500">*</span></x-label>
                 <x-input id="phone" type="tel" x-mask="(999) 999-9999" placeholder="(999) 999-9999" wire:model="phone" class="mt-1 w-full py-3"/>
                 <x-input-error for="phone" />
             </div>
             <div class="mt-4">
-                <x-label for="email">{{ __("Email Address") }}</x-label>
+                <x-label for="email">{{ __("Email Address") }} <span class="text-red-500">*</span></x-label>
                 <x-input id="email" type="email" wire:model="email" class="mt-1 w-full py-3" placeholder="john@example.com" />
                 <x-input-error for="email" />
             </div>
@@ -27,7 +27,7 @@
                 <x-input-error for="address" />
             </div>
             <div class="mt-4">
-                <x-label for="request_type">{{ __("Type of Request") }}</x-label>
+                <x-label for="request_type">{{ __("Type of Request") }} <span class="text-red-500">*</span></x-label>
                 <x-select id="request_type" wire:model="request_type" class="mt-1 w-full py-3">
                     <option value="general_inquiry">{{ __("General Inquiry") }}</option>
                     <option value="policy_info">{{ __("Policy Information Request") }}</option>
@@ -38,7 +38,7 @@
                 <x-input-error for="request_type" />
             </div>
             <div class="mt-4">
-                <x-label for="insurance_type">{{ __("Type of Insurance") }}</x-label>
+                <x-label for="insurance_type">{{ __("Type of Insurance") }} <span class="text-red-500">*</span></x-label>
                 <x-select id="insurance_type" wire:model="insurance_type" class="mt-1 w-full py-3">
                     <option value="auto">{{ __("Auto") }}</option>
                     <option value="home">{{ __("Home") }}</option>
