@@ -8,7 +8,7 @@
             </div>
             <div class="col-span-1">
                 <div class="font-bold">{{__("Personal Insurance")}}</div>
-                <ul class="mt-3 space-y-2">
+                <ul class="mt-3 space-y-2 text-sm">
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#auto">{{ __("Auto") }}</a></li>
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#motorcycle">{{ __("Motorcycle") }}</a></li>
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.personal-insurance') }}?#condo">{{ __("Condo") }}</a></li>
@@ -18,7 +18,7 @@
 
             <div class="col-span-1">
                 <div class="font-bold">{{ __("Commercial Insurance") }}</div>
-                <ul class="mt-3 space-y-2">
+                <ul class="mt-3 space-y-2 text-sm">
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.truck-insurance') }}">{{ __("Commercial Auto/Trucking") }}</a></li>
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.general-liability-insurance') }}">{{ __("General Liability") }}</a></li>
                     <li><a wire:navigate class="hover:underline hover:text-stone-900 transition-all" href="{{ route('web.professional-liability-insurance') }}">{{ __("Professional Liability") }}</a></li>
