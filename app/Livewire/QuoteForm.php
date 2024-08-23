@@ -39,7 +39,7 @@ class QuoteForm extends Component
     {
         $this->validate([
             'name' => 'required|string',
-            'email' => 'required|email:rfs,dns|unique:leads,email',
+            'email' => 'required|email:rfc,dns',
             'phone' => 'required|string',
             'request_type' => 'required',
             'insurance_type' => 'required',
