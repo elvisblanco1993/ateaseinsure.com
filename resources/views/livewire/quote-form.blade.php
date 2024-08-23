@@ -29,6 +29,7 @@
             <div class="mt-4">
                 <x-label for="request_type">{{ __("Type of Request") }} <span class="text-red-500">*</span></x-label>
                 <x-select id="request_type" wire:model="request_type" class="mt-1 w-full py-3">
+                    <option value="">{{ __("Select an option") }}</option>
                     <option value="general_inquiry">{{ __("General Inquiry") }}</option>
                     <option value="policy_info">{{ __("Policy Information Request") }}</option>
                     <option value="insurance_claim">{{ __("Insurance Claim") }}</option>
@@ -40,6 +41,7 @@
             <div class="mt-4">
                 <x-label for="insurance_type">{{ __("Type of Insurance") }} <span class="text-red-500">*</span></x-label>
                 <x-select id="insurance_type" wire:model="insurance_type" class="mt-1 w-full py-3">
+                    <option value="">{{ __("Select an option") }}</option>
                     <option value="auto">{{ __("Auto") }}</option>
                     <option value="home">{{ __("Home") }}</option>
                     <option value="health">{{ __("Health") }}</option>

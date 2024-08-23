@@ -5,7 +5,7 @@
                 @forelse ($slides as $slide)
                     <li class="splide__slide size-full bg-cover bg-center" style="background-image: url('{{ asset($slide->bg_url) }}')">
                         <div class="size-full flex items-center bg-black/20 text-white">
-                            <div class="size-full max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                            <div class="size-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                                 <div class="size-full flex items-center justify-center md:justify-start">
                                     <div class="block text-center md:text-left">
                                         <h1 class="text-4xl md:text-6xl font-bold">{{ $slide->title }}</h1>

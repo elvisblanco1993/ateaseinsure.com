@@ -8,9 +8,8 @@
     </x-slot>
 
     <div class="my-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg">
+        <x-input type="search" wire:model.live.debounce.250="query" placeholder="Search..." />
+        <div class="mt-6 relative overflow-x-auto shadow-md sm:rounded-lg">
             <table class="w-full text-sm text-left rtl:text-right text-gray-500 dark:text-gray-400">
                 <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
                     <tr>
@@ -44,11 +43,11 @@
                             <td class="px-6 py-4">
                                 {{$lead->phone}}
                             </td>
-                            <td class="px-6 py-4">
-                                {{$lead->subject}}
+                            <td class="px-6 py-4 capitalize">
+                                {{$lead->insurance_type . ', ' . $lead->request_type}}
                             </td>
                             <td class="px-6 py-4 text-right">
-                                <a href="#"
+                                <a href="{{ route('lead.details', ['lead' => $lead->id]) }}"
                                     class="font-medium text-blue-600 dark:text-blue-500 hover:underline"
                                 >{{__("View details")}}</a>
                             </td>

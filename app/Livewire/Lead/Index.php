@@ -10,10 +10,12 @@ class Index extends Component
 {
     use WithPagination;
 
+    public $query = '';
+
     public function render()
     {
         return view('livewire.lead.index', [
-            'leads' => Lead::paginate(15)
+            'leads' => Lead::search($this->query)->paginate(15)
         ]);
     }
 }
