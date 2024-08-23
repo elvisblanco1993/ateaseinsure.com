@@ -3,8 +3,8 @@
 [x] Regenerate security certificates.
 [x] Publish the slider cards.
 [x] Connect Tawk.To account.
-[] Disable user registration after Melba has her account created.
+[x] Disable user registration after Melba has her account created.
 [] Add business hours to Contact page.
-[] Send website design bill ($425).
-[] Send website hosting subscription bill ($25/month).
-[] Publish website.
+[x] Send website design bill ($425).
+[] Send website hosting subscription bill ($15/month).
+[x] Publish website.

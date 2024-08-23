@@ -28,7 +28,7 @@
             {{-- Mobile menu --}}
             <div class="md:hidden">
                 <div class="flex items-center space-x-4">
-                    <a href="" class="text-sm font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
+                    <a href="{{ route('web.contact') }}" class="text-sm font-semibold text-stone-700 hover:text-[#5c9c0d] transition-all">
                         {{ __("Get a Quote") }}
                     </a>
                     <button x-on:click="open = ! open">
