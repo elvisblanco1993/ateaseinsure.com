@@ -17,7 +17,10 @@
 
     <!-- Styles -->
     @livewireStyles
-    @livewireRecaptcha
+
+    @if ( request()->routeIs('web.contact') )
+        @livewireRecaptcha
+    @endif
 
     <!--Start of Tawk.to Script-->
     <script type="text/javascript">
