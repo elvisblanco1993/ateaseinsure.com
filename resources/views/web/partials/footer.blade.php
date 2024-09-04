@@ -32,7 +32,7 @@
                 <div class="col-span-2 md:col-span-1">
                     <ul class="space-y-3">
                         <li>
-                            <a class="inline-flex items-center space-x-3" href="tel:+19549898552">
+                            <a class="inline-flex items-center space-x-3 hover:underline" href="tel:+19549898552">
                                 <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
                                         <path fill-rule="evenodd" d="M2 3.5A1.5 1.5 0 0 1 3.5 2h1.148a1.5 1.5 0 0 1 1.465 1.175l.716 3.223a1.5 1.5 0 0 1-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 0 0 6.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 0 1 1.767-1.052l3.223.716A1.5 1.5 0 0 1 18 15.352V16.5a1.5 1.5 0 0 1-1.5 1.5H15c-1.149 0-2.263-.15-3.326-.43A13.022 13.022 0 0 1 2.43 8.326 13.019 13.019 0 0 1 2 5V3.5Z" clip-rule="evenodd" />
@@ -42,7 +42,7 @@
                             </a>
                         </li>
                         <li>
-                            <a class="inline-flex items-center space-x-3" href="#">
+                            <a class="inline-flex items-center space-x-3 hover:underline" href="#">
                                 <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
                                         <path fill-rule="evenodd" d="M5 2.75C5 1.784 5.784 1 6.75 1h6.5c.966 0 1.75.784 1.75 1.75v3.552c.377.046.752.097 1.126.153A2.212 2.212 0 0 1 18 8.653v4.097A2.25 2.25 0 0 1 15.75 15h-.241l.305 1.984A1.75 1.75 0 0 1 14.084 19H5.915a1.75 1.75 0 0 1-1.73-2.016L4.492 15H4.25A2.25 2.25 0 0 1 2 12.75V8.653c0-1.082.775-2.034 1.874-2.198.374-.056.75-.107 1.127-.153L5 6.25v-3.5Zm8.5 3.397a41.533 41.533 0 0 0-7 0V2.75a.25.25 0 0 1 .25-.25h6.5a.25.25 0 0 1 .25.25v3.397ZM6.608 12.5a.25.25 0 0 0-.247.212l-.693 4.5a.25.25 0 0 0 .247.288h8.17a.25.25 0 0 0 .246-.288l-.692-4.5a.25.25 0 0 0-.247-.212H6.608Z" clip-rule="evenodd" />
@@ -52,7 +52,7 @@
                             </a>
                         </li>
                         <li>
-                            <a class="inline-flex items-center space-x-3" href="mailto:info@ateaseinsure.com?subject=Insurance%20Inquiry&body=Dear%20At%20Ease%20Insurance%20Team%2C%0D%0A%0D%0AI%20am%20interested%20in%20learning%20more%20about%20your%20insurance%20services.%20Please%20provide%20me%20with%20more%20information%20at%20your%20earliest%20convenience.%0D%0A%0D%0AThank%20you.%0D%0A%0D%0ARegards%2C%0D%0A%5BYour%20Name%5D">
+                            <a class="inline-flex items-center space-x-3 hover:underline" href="mailto:info@ateaseinsure.com?subject=Insurance%20Inquiry&body=Dear%20At%20Ease%20Insurance%20Team%2C%0D%0A%0D%0AI%20am%20interested%20in%20learning%20more%20about%20your%20insurance%20services.%20Please%20provide%20me%20with%20more%20information%20at%20your%20earliest%20convenience.%0D%0A%0D%0AThank%20you.%0D%0A%0D%0ARegards%2C%0D%0A%5BYour%20Name%5D">
                                 <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
                                         <path d="M3 4a2 2 0 0 0-2 2v1.161l8.441 4.221a1.25 1.25 0 0 0 1.118 0L19 7.162V6a2 2 0 0 0-2-2H3Z" />
@@ -62,11 +62,22 @@
                                 <span class="font-medium">{{ __("info@ateaseinsure.com") }}</span>
                             </a>
                         </li>
+                        <li class="inline-flex items-start space-x-3">
+                            <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm.75-13a.75.75 0 0 0-1.5 0v5c0 .414.336.75.75.75h4a.75.75 0 0 0 0-1.5h-3.25V5Z" clip-rule="evenodd" />
+                                </svg>
+                            </div>
+                            <div class="font-medium">
+                                <div class="">{{__("Monday to Friday")}}: 9:00 AM - 5:00 PM</div>
+                                <div class="">{{__("Saturday")}}: 9:00 AM - 1:00 PM</div>
+                            </div>
+                        </li>
                     </ul>
                 </div>
                 <div class="col-span-2 md:col-span-1">
                     <iframe
-                        class="rounded-lg w-full md:w-[82%] h-[100px] md:h-[90px]"
+                        class="rounded-lg w-full md:w-[82%] h-[100px] md:h-[120px]"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3585.7952421040955!2d-80.26749298401803!3d26.00752400472703!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a8b0014147e3%3A0x6eea31d5ec4b2895!2s9050%20Pines%20Blvd%20suite%20450-00%2C%20Pembroke%20Pines%2C%20FL%2033024!5e0!3m2!1sen!2sus!4v1659580002387!5m2!1sen!2sus"
                         class="aspect-square"
                         allowfullscreen=""
@@ -77,7 +88,7 @@
 
 
                     <div class="block mt-3">
-                        <a class="inline-flex items-center space-x-3" href="https://goo.gl/maps/PWcFENJo9gy3Rx146" target="_google_maps">
+                        <a class="inline-flex items-center space-x-3 hover:underline" href="https://goo.gl/maps/PWcFENJo9gy3Rx146" target="_google_maps">
                             <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 flex-none">
                                     <path fill-rule="evenodd" d="M8.157 2.176a1.5 1.5 0 0 0-1.147 0l-4.084 1.69A1.5 1.5 0 0 0 2 5.25v10.877a1.5 1.5 0 0 0 2.074 1.386l3.51-1.452 4.26 1.762a1.5 1.5 0 0 0 1.146 0l4.083-1.69A1.5 1.5 0 0 0 18 14.75V3.872a1.5 1.5 0 0 0-2.073-1.386l-3.51 1.452-4.26-1.762ZM7.58 5a.75.75 0 0 1 .75.75v6.5a.75.75 0 0 1-1.5 0v-6.5A.75.75 0 0 1 7.58 5Zm5.59 2.75a.75.75 0 0 0-1.5 0v6.5a.75.75 0 0 0 1.5 0v-6.5Z" clip-rule="evenodd" />
