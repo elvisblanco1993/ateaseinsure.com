@@ -42,6 +42,17 @@
                             </a>
                         </li>
                         <li>
+                            <a class="inline-flex items-center space-x-3 hover:underline" href="sms:+19549898553">
+                                <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
+                                        <path d="M3.505 2.365A41.369 41.369 0 0 1 9 2c1.863 0 3.697.124 5.495.365 1.247.167 2.18 1.108 2.435 2.268a4.45 4.45 0 0 0-.577-.069 43.141 43.141 0 0 0-4.706 0C9.229 4.696 7.5 6.727 7.5 8.998v2.24c0 1.413.67 2.735 1.76 3.562l-2.98 2.98A.75.75 0 0 1 5 17.25v-3.443c-.501-.048-1-.106-1.495-.172C2.033 13.438 1 12.162 1 10.72V5.28c0-1.441 1.033-2.717 2.505-2.914Z" />
+                                        <path d="M14 6c-.762 0-1.52.02-2.271.062C10.157 6.148 9 7.472 9 8.998v2.24c0 1.519 1.147 2.839 2.71 2.935.214.013.428.024.642.034.2.009.385.09.518.224l2.35 2.35a.75.75 0 0 0 1.28-.531v-2.07c1.453-.195 2.5-1.463 2.5-2.915V8.998c0-1.526-1.157-2.85-2.729-2.936A41.645 41.645 0 0 0 14 6Z" />
+                                    </svg>
+                                </div>
+                                <span class="font-medium">{{ __("(954) 989-8553") }}</span>
+                            </a>
+                        </li>
+                        <li>
                             <a class="inline-flex items-center space-x-3 hover:underline" href="#">
                                 <div class="size-8 aspect-square rounded-full border flex items-center justify-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
@@ -77,7 +88,7 @@
                 </div>
                 <div class="col-span-2 md:col-span-1">
                     <iframe
-                        class="rounded-lg w-full md:w-[82%] h-[100px] md:h-[120px]"
+                        class="rounded-lg w-full md:w-[82%] h-[100px] md:h-[160px]"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3585.7952421040955!2d-80.26749298401803!3d26.00752400472703!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a8b0014147e3%3A0x6eea31d5ec4b2895!2s9050%20Pines%20Blvd%20suite%20450-00%2C%20Pembroke%20Pines%2C%20FL%2033024!5e0!3m2!1sen!2sus!4v1659580002387!5m2!1sen!2sus"
                         class="aspect-square"
                         allowfullscreen=""
