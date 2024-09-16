@@ -110,7 +110,7 @@
                             </div>
                         </div>
 
-                        <div class="mt-8 justify grid grid-cols-1 items-center gap-8 md:grid-cols-3">
+                        <div class="mt-8 justify grid grid-cols-2 items-center gap-8 md:grid-cols-4">
                             <!-- Logo 5 -->
                             <div class="flex justify-center">
                                 <img class="h-8" src="{{ asset('logos/kemper.svg') }}" alt="Kemper/Infinity" />
@@ -122,6 +122,10 @@
                             <!-- Logo 7 -->
                             <div class="last-logos flex justify-center">
                                 <img class="h-14 bg-[#005188] p-1" src="{{ asset('logos/logo_universal_group.png') }}" alt="Universal" />
+                            </div>
+                            <!-- Logo 8 -->
+                            <div class="last-logos flex justify-center">
+                                <img class="h-14 sm:h-14 p-1" src="{{ asset('logos/logo-progressive.svg') }}" alt="Progressive" />
                             </div>
                         </div>
                     </div>
