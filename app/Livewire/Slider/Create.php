@@ -44,7 +44,7 @@ class Create extends Component
         ]);
 
         Slider::create([
-            'bg_url' => $this->background->store('slides'),
+            'bg_url' => $this->background->storePublicly('slides'),
             'title' => $this->title,
             'subtitle' => $this->subtitle,
             'first_btn' => json_encode([

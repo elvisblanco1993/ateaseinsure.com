@@ -71,7 +71,7 @@ return [
 
     'links' => [
         public_path('storage') => storage_path('app/public'),
-        public_path('slides') => storage_path('app/slides'),
+        public_path('slides') => storage_path('app/public/slides'),
     ],
 
 ];
