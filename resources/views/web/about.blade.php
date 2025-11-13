@@ -33,17 +33,17 @@
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
                         <a href="#">Melba Solano</a>
                     </h3>
-                    <span class="text-gray-500">Founder & Owner</span>
+                    <span class="text-gray-500">Founder & Owner / Licensed Insurance Agent</span>
                     <p class="mt-3 mb-4 font-light text-gray-500">Leading the company with her expertise in accounting and entrepreneurial spirit, she promotes financial innovation and ensures efficiency and transparency in its business operations.</p>
                 </div>
             </div>
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
                 <a href="#" class="flex-none h-full">
-                    <img class="sm:w-44 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/kelly.webp')}}" alt="Bonnie Avatar">
+                    <img class="sm:w-44 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/renato.jpeg')}}" alt="Bonnie Avatar">
                 </a>
                 <div class="p-5">
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
-                        <a href="#">Kelly Chavarria</a>
+                        <a href="#">Renato Cortez</a>
                     </h3>
                     <span class="text-gray-500">Licensed Insurance Agent</span>
                     <p class="mt-3 mb-4 font-light text-gray-500 text-justify">With over 16 years of experience, she helps protect families with personalized insurance advice. Reach out for guidance on the best coverage options for your budget and needs.</p>
