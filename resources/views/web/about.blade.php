@@ -27,7 +27,7 @@
         <div class="mt-12 grid sm:grid-cols-2 gap-8">
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
                 <a href="#" class="flex-none h-full">
-                    <img class="sm:w-44 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/melba.webp')}}" alt="Bonnie Avatar">
+                    <img class="sm:w-64 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/melba.webp')}}" alt="Bonnie Avatar">
                 </a>
                 <div class="p-5">
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
@@ -39,7 +39,7 @@
             </div>
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
                 <a href="#" class="flex-none h-full">
-                    <img class="sm:w-44 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/renato.jpeg')}}" alt="Bonnie Avatar">
+                    <img class="sm:w-64 h-full object-cover flex-none rounded-lg sm:rounded-none sm:rounded-l-lg" src="{{asset('static/renato.jpeg')}}" alt="Bonnie Avatar">
                 </a>
                 <div class="p-5">
                     <h3 class="text-xl font-bold tracking-tight text-gray-900">
