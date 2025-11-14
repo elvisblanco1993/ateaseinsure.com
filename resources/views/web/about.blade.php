@@ -46,7 +46,7 @@
                         <a href="#">Renato Cortez</a>
                     </h3>
                     <span class="text-gray-500">Licensed Insurance Agent</span>
-                    <p class="mt-3 mb-4 font-light text-gray-500 text-justify">With over 16 years of experience, she helps protect families with personalized insurance advice. Reach out for guidance on the best coverage options for your budget and needs.</p>
+                    <p class="mt-3 mb-4 font-light text-gray-500 text-justify">Renato Cortez is a licensed insurance professional (220) dedicated to helping individuals and families protect what matters most. With a strong commitment to education, integrity, and personalized service, Renato guides clients through the complexities of insurance with clarity and care. He focuses on building long-term relationships, providing tailored coverage solutions, and ensuring every client feels confident in their financial protection for the future.</p>
                 </div>
             </div>
         </div>
