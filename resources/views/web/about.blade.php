@@ -34,7 +34,7 @@
                         <a href="#">Melba Solano</a>
                     </h3>
                     <span class="text-gray-500">Founder & Owner / Licensed Insurance Agent</span>
-                    <p class="mt-3 mb-4 font-light text-gray-500">Leading the company with her expertise in accounting and entrepreneurial spirit, she promotes financial innovation and ensures efficiency and transparency in its business operations.</p>
+                    <p class="mt-3 mb-4 font-light text-gray-500">Melba Solano is a licensed insurance professional with a strong background in accounting, business operations, and risk management. She is dedicated to helping clients protect their homes, businesses, and financial wellbeing with clear, customized insurance solutions. Known for her integrity, transparency, and client-first approach, Melba ensures every client receives reliable guidance and coverage tailored to their needs.</p>
                 </div>
             </div>
             <div class="items-center bg-gray-50 rounded-lg shadow sm:flex">
